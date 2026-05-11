@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "html": "<html style=\"background-color: #D5F8E8\">\n  <header style=\"background-color: #19ab84;\n                 color:white;\n                 text-align:center\">\n    <h1><br>Экология <br>_</h1>\n  </header>\n  \n  <main style=\"background-color: #D5F8E8;\n               color:#19ab84\">\n    <h1>Что можно делать каждый день?</h1>\n    <p style=\"font-size:27px; color:black\">\n      -Экономить воду и электричество <br>\n      -Сдавать батарейки и пластик <br>\n      -Использовать многоразовую бутылку <br>\n      -Не мусорить на улице\n    </p> \n    \n    <p style=\"text-align:center\">\n      <img src=\"assets/eco.png\" width=\"100%\">\n    </p> \n  </main>   \n  <footer style=\"background-color: #417289;\n                 text-align:center;\n                 color:white\">\n    <h2>\n      © 2025 Урок  \"Веб-разработка\"\n    </h2> \n    <h3> <a href=\"\" style=\"color:white\">\n      Подробнее про экологию\n     </a><br>_ </h3> \n  </footer>\n</html>\n  \n  ",
+  "css": "",
+  "js": "",
+  "exportedAt": "2026-05-11T18:34:32.367Z"
+}
